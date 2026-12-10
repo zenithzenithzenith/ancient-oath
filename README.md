@@ -11,14 +11,14 @@ local frames and local scripts.
 
 ## Run
 
-Double-click `Ancient Oath.html`, or serve the folder with any static server
+Double-click `index.html`, or serve the folder with any static server
 (`python -m http.server`, `npx serve`, or anything else).
 
 ## Structure
 
 | Path | Contents |
 | --- | --- |
-| `Ancient Oath.html` | markup, CSS and all animation logic |
+| `index.html` | markup, CSS and all animation logic |
 | `obol-assets/js/` | GSAP, ScrollTrigger, SplitText, Locomotive Scroll |
 | `obol-assets/frames/` | the 120 hero frames (`000.webp` … `119.webp`) |
 | `obol-assets/img/` | arch layers, chapter layers, wordmark (all generated for this repo) |

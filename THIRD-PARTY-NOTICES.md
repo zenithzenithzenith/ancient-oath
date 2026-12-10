@@ -1,7 +1,7 @@
 # Third-party notices
 
 The MIT license in `LICENSE` covers the source code written for this project
-(`Ancient Oath.html`, layout, styling, animation wiring, and the build of the
+(`index.html`, layout, styling, animation wiring, and the build of the
 scroll-driven sequences).
 
 It does **not** cover the files listed below. Each keeps its own license, and
