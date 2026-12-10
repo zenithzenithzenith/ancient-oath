@@ -1,5 +1,7 @@
 # OBOL — the coin that came back
 
+**Live demo:** https://zenithzenithzenith.github.io/ancient-oath/
+
 A scroll-driven editorial piece: 120 still frames are streamed into the page and
 scrubbed against scroll position on a canvas, so the hero moves like film rather
 than like a video. Type splits into words and characters as each section enters,
